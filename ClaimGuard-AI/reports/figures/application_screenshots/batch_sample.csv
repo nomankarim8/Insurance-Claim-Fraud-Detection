@@ -1,0 +1,21 @@
+Month,WeekOfMonth,DayOfWeek,Make,AccidentArea,DayOfWeekClaimed,MonthClaimed,WeekOfMonthClaimed,PolicyType,VehicleCategory,VehiclePrice,Deductible,DriverRating,Days_Policy_Accident,Days_Policy_Claim,PastNumberOfClaims,AgeOfVehicle,AgentType,NumberOfCars,Year,BasePolicy
+Dec,5,Wednesday,Honda,Urban,Tuesday,Jan,1,Sport - Liability,Sport,more than 69000,300,1,more than 30,more than 30,none,3 years,External,3 to 4,1994,Liability
+Jan,3,Wednesday,Honda,Urban,Monday,Jan,4,Sport - Collision,Sport,more than 69000,400,4,more than 30,more than 30,none,6 years,External,1 vehicle,1994,Collision
+Oct,5,Friday,Honda,Urban,Thursday,Nov,2,Sport - Collision,Sport,more than 69000,400,3,more than 30,more than 30,1,7 years,External,1 vehicle,1994,Collision
+Jun,2,Saturday,Toyota,Rural,Friday,Jul,1,Sedan - Liability,Sport,20000 to 29000,400,2,more than 30,more than 30,1,more than 7,External,1 vehicle,1994,Liability
+Jan,5,Monday,Honda,Urban,Tuesday,Feb,2,Sport - Collision,Sport,more than 69000,400,1,more than 30,more than 30,none,5 years,External,1 vehicle,1994,Collision
+Oct,4,Friday,Honda,Urban,Wednesday,Nov,1,Sport - Collision,Sport,more than 69000,400,3,more than 30,more than 30,none,5 years,External,1 vehicle,1994,Collision
+Feb,1,Saturday,Honda,Urban,Monday,Feb,3,Sport - Collision,Sport,more than 69000,400,1,more than 30,more than 30,1,7 years,External,1 vehicle,1994,Collision
+Nov,1,Friday,Honda,Urban,Tuesday,Mar,4,Sport - Collision,Sport,more than 69000,400,4,more than 30,more than 30,1,new,External,1 vehicle,1994,Collision
+Dec,4,Saturday,Honda,Urban,Wednesday,Dec,5,Sport - Collision,Sport,more than 69000,400,4,more than 30,more than 30,none,6 years,External,1 vehicle,1994,Collision
+Apr,3,Tuesday,Ford,Urban,Wednesday,Apr,3,Utility - All Perils,Utility,more than 69000,400,1,more than 30,more than 30,2 to 4,more than 7,External,1 vehicle,1994,All Perils
+Mar,2,Sunday,Mazda,Urban,Wednesday,Mar,3,Sedan - All Perils,Sedan,more than 69000,400,3,more than 30,more than 30,none,more than 7,External,1 vehicle,1994,All Perils
+Mar,5,Monday,Honda,Urban,Monday,Mar,5,Sedan - Liability,Sport,20000 to 29000,400,1,more than 30,more than 30,2 to 4,more than 7,External,1 vehicle,1994,Liability
+Jan,3,Friday,Ford,Urban,Friday,Jan,3,Sedan - Liability,Sport,more than 69000,400,1,more than 30,more than 30,1,7 years,External,1 vehicle,1994,Liability
+Jan,5,Friday,Honda,Rural,Wednesday,Feb,1,Sedan - Collision,Sedan,more than 69000,400,3,more than 30,more than 30,none,new,External,1 vehicle,1994,Collision
+Jan,5,Monday,Ford,Urban,Thursday,Feb,1,Sedan - Liability,Sport,more than 69000,400,1,more than 30,more than 30,none,more than 7,External,1 vehicle,1994,Liability
+Aug,4,Tuesday,Ford,Urban,Monday,Aug,5,Sedan - Liability,Sport,more than 69000,400,1,more than 30,more than 30,none,6 years,External,1 vehicle,1994,Liability
+Apr,4,Thursday,Ford,Urban,Wednesday,May,1,Sedan - All Perils,Sedan,more than 69000,400,4,more than 30,more than 30,none,7 years,External,1 vehicle,1994,All Perils
+Jul,5,Sunday,Chevrolet,Urban,Wednesday,Aug,1,Sedan - Collision,Sedan,20000 to 29000,400,1,more than 30,more than 30,none,7 years,External,1 vehicle,1994,Collision
+May,4,Thursday,Pontiac,Urban,Monday,May,5,Sedan - Liability,Sport,20000 to 29000,400,1,more than 30,more than 30,1,7 years,External,1 vehicle,1994,Liability
+Apr,4,Monday,Honda,Urban,Tuesday,May,1,Sedan - Liability,Sport,more than 69000,400,2,more than 30,more than 30,2 to 4,6 years,External,1 vehicle,1994,Liability
