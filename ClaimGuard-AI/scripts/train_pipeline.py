@@ -250,7 +250,9 @@ pd.DataFrame({
 # Reproducible plots
 sns.set_theme(style="dark")
 fig, ax = plt.subplots(figsize=(8, 5))
-sns.countplot(x=df[C.TARGET_COL], ax=ax, palette=["#38bdf8", "#f87171"])
+sns.countplot(data=df, x=C.TARGET_COL, hue=C.TARGET_COL, ax=ax,
+              palette=["#38bdf8", "#f87171"], legend=False)
+ax.set_xticks([0, 1])
 ax.set_xticklabels(["Legitimate", "Fraud"])
 ax.set_title("Claim class distribution")
 fig.tight_layout()
