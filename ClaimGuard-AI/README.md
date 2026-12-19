@@ -2,7 +2,7 @@
 
 **Explainable, calibrated and uncertainty-aware insurance claim fraud-risk screening**
 
-![Streamlit](https://img.shields.io/badge/Streamlit-1.60-FF4B4B)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.60-38BDF8)
 ![Python](https://img.shields.io/badge/Python-3.13+-3776AB)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-F7931E)
 

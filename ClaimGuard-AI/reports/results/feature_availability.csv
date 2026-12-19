@@ -1,0 +1,34 @@
+column,availability,rationale
+Month,Early screening / scenario A,Reasonably available during initial claim screening.
+WeekOfMonth,Early screening / scenario A,Reasonably available during initial claim screening.
+DayOfWeek,Early screening / scenario A,Reasonably available during initial claim screening.
+Make,Early screening / scenario A,Reasonably available during initial claim screening.
+AccidentArea,Early screening / scenario A,Reasonably available during initial claim screening.
+DayOfWeekClaimed,Early screening / scenario A,Reasonably available during initial claim screening.
+MonthClaimed,Early screening / scenario A,Reasonably available during initial claim screening.
+WeekOfMonthClaimed,Early screening / scenario A,Reasonably available during initial claim screening.
+Sex,Protected / post-hoc audit,Not used in default production features; retained only for fairness audit.
+MaritalStatus,Protected / post-hoc audit,Not used in default production features; retained only for fairness audit.
+Age,Protected / post-hoc audit,Not used in default production features; retained only for fairness audit.
+Fault,Retrospective / scenario B,May become available after investigation or claim processing.
+PolicyType,Early screening / scenario A,Reasonably available during initial claim screening.
+VehicleCategory,Early screening / scenario A,Reasonably available during initial claim screening.
+VehiclePrice,Early screening / scenario A,Reasonably available during initial claim screening.
+FraudFound_P,Label / excluded from features,Used only for supervised training and final labelled evaluation.
+PolicyNumber,Identifier / excluded,PolicyNumber and RepNumber are excluded to avoid direct and investigator-specific shortcut learning.
+RepNumber,Identifier / excluded,PolicyNumber and RepNumber are excluded to avoid direct and investigator-specific shortcut learning.
+Deductible,Early screening / scenario A,Reasonably available during initial claim screening.
+DriverRating,Early screening / scenario A,Reasonably available during initial claim screening.
+Days_Policy_Accident,Early screening / scenario A,Reasonably available during initial claim screening.
+Days_Policy_Claim,Early screening / scenario A,Reasonably available during initial claim screening.
+PastNumberOfClaims,Early screening / scenario A,Reasonably available during initial claim screening.
+AgeOfVehicle,Early screening / scenario A,Reasonably available during initial claim screening.
+AgeOfPolicyHolder,Protected / post-hoc audit,Not used in default production features; retained only for fairness audit.
+PoliceReportFiled,Retrospective / scenario B,May become available after investigation or claim processing.
+WitnessPresent,Retrospective / scenario B,May become available after investigation or claim processing.
+AgentType,Early screening / scenario A,Reasonably available during initial claim screening.
+NumberOfSuppliments,Retrospective / scenario B,May become available after investigation or claim processing.
+AddressChange_Claim,Retrospective / scenario B,May become available after investigation or claim processing.
+NumberOfCars,Early screening / scenario A,Reasonably available during initial claim screening.
+Year,Early screening / scenario A,Reasonably available during initial claim screening.
+BasePolicy,Early screening / scenario A,Reasonably available during initial claim screening.

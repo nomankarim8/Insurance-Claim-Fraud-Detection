@@ -42,6 +42,28 @@ audit = pd.DataFrame({
     "unique": df.nunique(),
 })
 audit.to_csv(C.RESULTS_DIR / "data_audit.csv", index=False)
+feature_availability = []
+for column in df.columns:
+    if column in C.IDENTIFIER_COLS:
+        availability = "Identifier / excluded"
+        rationale = "PolicyNumber and RepNumber are excluded to avoid direct and investigator-specific shortcut learning."
+    elif column in C.SENSITIVE_COLS:
+        availability = "Protected / post-hoc audit"
+        rationale = "Not used in default production features; retained only for fairness audit."
+    elif column in C.RETROSPECTIVE_ONLY:
+        availability = "Retrospective / scenario B"
+        rationale = "May become available after investigation or claim processing."
+    elif column == C.TARGET_COL:
+        availability = "Label / excluded from features"
+        rationale = "Used only for supervised training and final labelled evaluation."
+    elif column in C.EARLY_FEATURES:
+        availability = "Early screening / scenario A"
+        rationale = "Reasonably available during initial claim screening."
+    else:
+        availability = "Review required"
+        rationale = "Not included in the default early-screening feature set."
+    feature_availability.append({"column": column, "availability": availability, "rationale": rationale})
+pd.DataFrame(feature_availability).to_csv(C.RESULTS_DIR / "feature_availability.csv", index=False)
 pd.DataFrame({
     "class": ["Legitimate", "Fraud"],
     "count": [summary["legitimate"], summary["fraud"]],
@@ -228,7 +250,7 @@ pd.DataFrame({
 # Reproducible plots
 sns.set_theme(style="dark")
 fig, ax = plt.subplots(figsize=(8, 5))
-sns.countplot(x=df[C.TARGET_COL], ax=ax, palette=["#60a5fa", "#f87171"])
+sns.countplot(x=df[C.TARGET_COL], ax=ax, palette=["#38bdf8", "#f87171"])
 ax.set_xticklabels(["Legitimate", "Fraud"])
 ax.set_title("Claim class distribution")
 fig.tight_layout()
@@ -237,7 +259,7 @@ plt.close(fig)
 
 fig, ax = plt.subplots(figsize=(9, 5))
 comparison_df.sort_values("cv_pr_auc_mean").plot(
-    x="model", y="cv_pr_auc_mean", kind="barh", ax=ax, legend=False, color="#34d399"
+    x="model", y="cv_pr_auc_mean", kind="barh", ax=ax, legend=False, color="#38bdf8"
 )
 ax.set_xlabel("Cross-validation PR-AUC")
 ax.set_title("Model comparison")
@@ -247,7 +269,7 @@ plt.close(fig)
 
 cm = confusion_matrix(y_test, (cal_test >= threshold).astype(int))
 fig, ax = plt.subplots(figsize=(6, 5))
-sns.heatmap(cm, annot=True, fmt="d", cmap="Greens", xticklabels=["Legitimate", "Fraud"], yticklabels=["Legitimate", "Fraud"], ax=ax)
+sns.heatmap(cm, annot=True, fmt="d", cmap="Blues", xticklabels=["Legitimate", "Fraud"], yticklabels=["Legitimate", "Fraud"], ax=ax)
 ax.set_title("Final test confusion matrix")
 fig.tight_layout()
 fig.savefig(C.FIG_DIR / "final_confusion_matrix.png", dpi=180)
@@ -255,7 +277,7 @@ plt.close(fig)
 
 precision, recall, _ = precision_recall_curve(y_test, cal_test)
 fig, ax = plt.subplots(figsize=(7, 5))
-ax.plot(recall, precision, color="#34d399", lw=2)
+ax.plot(recall, precision, color="#38bdf8", lw=2)
 ax.set(title="Precision-Recall curve", xlabel="Recall", ylabel="Precision")
 fig.tight_layout()
 fig.savefig(C.FIG_DIR / "precision_recall_curve.png", dpi=180)
@@ -263,7 +285,7 @@ plt.close(fig)
 
 fpr, tpr, _ = roc_curve(y_test, cal_test)
 fig, ax = plt.subplots(figsize=(7, 5))
-ax.plot(fpr, tpr, color="#60a5fa", lw=2)
+ax.plot(fpr, tpr, color="#22d3ee", lw=2)
 ax.plot([0, 1], [0, 1], "k--", alpha=0.5)
 ax.set(title="ROC curve", xlabel="False Positive Rate", ylabel="True Positive Rate")
 fig.tight_layout()

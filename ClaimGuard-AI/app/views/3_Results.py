@@ -17,7 +17,7 @@ tabs = st.tabs(["Model Comparison", "Classification", "Calibration", "Conformal 
 with tabs[0]:
     st.dataframe(pd.read_csv(C.RESULTS_DIR / "model_comparison.csv"), width="stretch")
     mc = pd.read_csv(C.RESULTS_DIR / "model_comparison.csv").sort_values("cv_pr_auc_mean")
-    fig = px.bar(mc, x="cv_pr_auc_mean", y="model", orientation="h", color="cv_pr_auc_mean", color_continuous_scale=["#60a5fa","#34d399"])
+    fig = px.bar(mc, x="cv_pr_auc_mean", y="model", orientation="h", color="cv_pr_auc_mean", color_continuous_scale=["#0ea5e9","#38bdf8"])
     fig.update_layout(height=380, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font=dict(color="#cfe0d4"))
     st.plotly_chart(fig, width="stretch")
 with tabs[1]:

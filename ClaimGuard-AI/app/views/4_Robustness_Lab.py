@@ -34,8 +34,8 @@ b.metric("Mean probability change", f"{np.mean(np.abs(base['fraud_probability'] 
 c.metric("Additional OOD alerts", int(changed["ood_flag"].sum() - base["ood_flag"].sum()))
 
 fig = go.Figure()
-fig.add_trace(go.Histogram(x=base["fraud_probability"], name="Original", opacity=.55, marker_color="#60a5fa"))
-fig.add_trace(go.Histogram(x=changed["fraud_probability"], name="Perturbed", opacity=.55, marker_color="#34d399"))
+fig.add_trace(go.Histogram(x=base["fraud_probability"], name="Original", opacity=.55, marker_color="#0ea5e9"))
+fig.add_trace(go.Histogram(x=changed["fraud_probability"], name="Perturbed", opacity=.55, marker_color="#38bdf8"))
 fig.update_layout(barmode="overlay", height=380, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
                   font=dict(color="#cfe0d4"), title="Calibrated probability distributions")
 st.plotly_chart(fig, width="stretch")

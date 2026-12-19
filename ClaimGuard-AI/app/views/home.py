@@ -36,7 +36,7 @@ left, right = st.columns(2)
 with left:
     dist = pd.read_csv(C.RESULTS_DIR / "class_distribution.csv")
     fig = px.pie(dist, names="class", values="count", hole=.68,
-                 color="class", color_discrete_map={"Legitimate":"#60a5fa","Fraud":"#f87171"})
+                 color="class", color_discrete_map={"Legitimate":"#38bdf8","Fraud":"#f87171"})
     fig.update_layout(height=340, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
                       font=dict(color="#cfe0d4"), legend=dict(orientation="h"))
     st.plotly_chart(fig, width="stretch")

@@ -43,7 +43,7 @@ if submitted:
     X = pd.DataFrame([values])
     try:
         out = pipeline.predict(X).iloc[0]
-        color = "#34d399" if out["risk_decision"] == "Low Risk" else "#fbbf24" if "Review" in out["risk_decision"] or "Risk" in out["risk_decision"] else "#f87171"
+        color = "#38bdf8" if out["risk_decision"] == "Low Risk" else "#fbbf24" if "Review" in out["risk_decision"] or "Risk" in out["risk_decision"] else "#f87171"
         st.markdown(f"<div class='verdict' style='--c:{color}'><div class='eyebrow'>System outcome</div><div class='big'>{out['risk_decision']}</div>"
                     f"<div class='sub'>Calibrated fraud probability: <b>{out['fraud_probability']:.1%}</b>. Conformal set: <b>{out['conformal_set']}</b>. "
                     f"{'Out-of-distribution alert.' if bool(out['ood_flag']) else 'Within the broad training-data distribution.'}</div></div>", unsafe_allow_html=True)

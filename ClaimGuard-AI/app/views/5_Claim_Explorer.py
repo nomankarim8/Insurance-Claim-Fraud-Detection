@@ -37,12 +37,12 @@ c.metric("Fraud rate", f"{filtered['FraudFound_P'].mean()*100:.2f}%")
 left, right = st.columns(2)
 with left:
     fig = px.histogram(filtered, x="Age", color="FraudFound_P", barmode="overlay",
-                       color_discrete_map={0:"#60a5fa",1:"#f87171"})
+                       color_discrete_map={0:"#38bdf8",1:"#f87171"})
     fig.update_layout(height=350, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font=dict(color="#cfe0d4"))
     st.plotly_chart(fig, width="stretch")
 with right:
     cross = filtered.groupby(["VehicleCategory","FraudFound_P"]).size().reset_index(name="count")
     fig = px.bar(cross, x="VehicleCategory", y="count", color="FraudFound_P", barmode="group",
-                 color_discrete_map={0:"#60a5fa",1:"#f87171"})
+                 color_discrete_map={0:"#38bdf8",1:"#f87171"})
     fig.update_layout(height=350, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font=dict(color="#cfe0d4"))
     st.plotly_chart(fig, width="stretch")

@@ -43,7 +43,7 @@ for i, (name, title) in enumerate(zip(names, titles)):
     elif i == 2:
         cells += [
             new_markdown_cell("## Exploratory visualizations"),
-            new_code_cell("import pandas as pd\nimport matplotlib.pyplot as plt\nfrom src.data import load_raw\ndf = load_raw()\ncounts = df['FraudFound_P'].value_counts().sort_index()\ncounts.plot(kind='bar', color=['#60a5fa','#f87171'], title='Legitimate vs Fraud')\nplt.xticks([0,1], ['Legitimate','Fraud'], rotation=0)\nplt.tight_layout()\nplt.show()"),
+            new_code_cell("import pandas as pd\nimport matplotlib.pyplot as plt\nfrom src.data import load_raw\ndf = load_raw()\ncounts = df['FraudFound_P'].value_counts().sort_index()\ncounts.plot(kind='bar', color=['#38bdf8','#f87171'], title='Legitimate vs Fraud')\nplt.xticks([0,1], ['Legitimate','Fraud'], rotation=0)\nplt.tight_layout()\nplt.show()"),
         ]
     elif i == 3:
         cells += [

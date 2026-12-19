@@ -15,10 +15,10 @@ prs.slide_height = Inches(7.5)
 def title_slide(title, subtitle):
     slide = prs.slides.add_slide(prs.slide_layouts[6])
     bg = slide.background.fill
-    bg.solid(); bg.fore_color.rgb = RGBColor(10,16,13)
+    bg.solid();     bg.fore_color.rgb = RGBColor(7,17,31)
     box = slide.shapes.add_textbox(Inches(.8), Inches(2), Inches(11.7), Inches(2.5))
     tf = box.text_frame
-    p = tf.paragraphs[0]; p.text = title; p.font.size = Pt(36); p.font.bold = True; p.font.color.rgb = RGBColor(52,211,153)
+    p = tf.paragraphs[0]; p.text = title; p.font.size = Pt(36); p.font.bold = True; p.font.color.rgb = RGBColor(56,189,248)
     p = tf.add_paragraph(); p.text = subtitle; p.font.size = Pt(20); p.font.color.rgb = RGBColor(230,239,233)
 
 title_slide("ClaimGuard AI", "Insurance Claim Fraud Detection | Research Project")

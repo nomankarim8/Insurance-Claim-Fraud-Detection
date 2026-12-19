@@ -5,5 +5,5 @@
   "fraud": 923,
   "fraud_percentage": 5.985732814526589,
   "missing_values": 0,
-  "duplicate_rows_removed": 0
+  "duplicate_rows": 0
 }

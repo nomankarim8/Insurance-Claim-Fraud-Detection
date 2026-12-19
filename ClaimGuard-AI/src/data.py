@@ -18,8 +18,6 @@ def load_raw(path=None):
         raise DataValidationError(f"Missing target column: {TARGET_COL}")
     if df[TARGET_COL].isna().any() or not set(df[TARGET_COL].dropna().unique()).issubset({0, 1}):
         raise DataValidationError("FraudFound_P must contain only 0 and 1")
-    if df.duplicated().sum():
-        df = df.drop_duplicates()
     return df
 
 
@@ -32,5 +30,5 @@ def dataset_summary(df):
         "fraud": int(counts.get(1, 0)),
         "fraud_percentage": float(counts.get(1, 0) / len(df) * 100),
         "missing_values": int(df.isna().sum().sum()),
-        "duplicate_rows_removed": int(df.duplicated().sum()),
+        "duplicate_rows": int(df.duplicated().sum()),
     }

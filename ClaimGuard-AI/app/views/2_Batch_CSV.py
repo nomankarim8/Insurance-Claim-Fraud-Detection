@@ -29,7 +29,7 @@ if uploaded:
         a.metric("Fraud-risk predictions", int(result["selected_by_threshold"].sum()))
         b.metric("Manual review", int((result["risk_decision"] == "Needs Manual Review").sum()))
         c.metric("Unknown / OOD", int(result["ood_flag"].sum()))
-        fig = px.histogram(result, x="fraud_probability", nbins=30, color_discrete_sequence=["#34d399"])
+        fig = px.histogram(result, x="fraud_probability", nbins=30, color_discrete_sequence=["#38bdf8"])
         fig.update_layout(height=350, paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font=dict(color="#cfe0d4"))
         st.plotly_chart(fig, width="stretch")
         st.dataframe(combined, width="stretch")
