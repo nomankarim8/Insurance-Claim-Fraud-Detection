@@ -1,0 +1,30 @@
+EXPERIMENT 08 - SUPPORT VECTOR MACHINE (SVM)
+Dataset: Iris (150 samples). Selected features: ['petal length (cm)', 'petal width (cm)'].
+Kernel: RBF (radial basis function), C=1.0, gamma='scale'.
+
+Train samples: 120 | Test samples: 30
+Accuracy : 0.9333
+Precision: 0.9333
+Recall   : 0.9333
+F1-score : 0.9333
+Confusion matrix:
+ [[10  0  0]
+ [ 0  9  1]
+ [ 0  1  9]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+      setosa     1.0000    1.0000    1.0000        10
+  versicolor     0.9000    0.9000    0.9000        10
+   virginica     0.9000    0.9000    0.9000        10
+
+    accuracy                         0.9333        30
+   macro avg     0.9333    0.9333    0.9333        30
+weighted avg     0.9333    0.9333    0.9333        30
+
+
+Saved confusion matrix: Output_Screenshots/Experiment_08/Experiment_08_SVM_Confusion_Matrix.png
+Saved decision boundary: Output_Screenshots/Experiment_08/Experiment_08_SVM_Decision_Boundary.png
+
+Result: The scaled RBF-SVM learned nonlinear class boundaries from two petal features. The two-dimensional view supports interpretation; it does not represent a model trained on all four Iris features.

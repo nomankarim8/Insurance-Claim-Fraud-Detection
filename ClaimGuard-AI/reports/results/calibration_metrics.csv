@@ -1,0 +1,2 @@
+method,brier_uncalibrated,ece_uncalibrated,brier_calibrated,ece_calibrated
+platt,0.05514443738847126,0.005207955933195956,0.05498814501599067,0.004106181772509791

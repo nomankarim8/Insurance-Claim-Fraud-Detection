@@ -1,0 +1,92 @@
+EXPERIMENT 01 - PANDAS LIBRARY OPERATIONS
+
+1) Pandas Series:
+ Asha    82
+Rafi    76
+Mina    91
+
+2) DataFrame loaded from CSV:
+Employee Department  Age  Salary  Experience
+    Asha         IT 24.0 62000.0           2
+    Rafi         HR 29.0 54000.0           5
+    Mina         IT 27.0 72000.0           4
+   Tuhin      Sales 31.0     NaN           7
+    Nila         HR  NaN 58000.0           3
+   Sajid      Sales 26.0 61000.0           3
+
+Shape: (6, 5) | Columns: ['Employee', 'Department', 'Age', 'Salary', 'Experience']
+
+First three rows:
+ Employee Department  Age  Salary  Experience
+    Asha         IT 24.0 62000.0           2
+    Rafi         HR 29.0 54000.0           5
+    Mina         IT 27.0 72000.0           4
+
+Last two rows:
+ Employee Department  Age  Salary  Experience
+    Nila         HR  NaN 58000.0           3
+   Sajid      Sales 26.0 61000.0           3
+
+3) Employee and Salary columns:
+ Employee  Salary
+    Asha 62000.0
+    Rafi 54000.0
+    Mina 72000.0
+   Tuhin     NaN
+    Nila 58000.0
+   Sajid 61000.0
+
+Employees with salary >= 60000 (before cleaning):
+ Employee  Salary
+    Asha 62000.0
+    Mina 72000.0
+   Sajid 61000.0
+
+4) Missing values before cleaning:
+ Employee      0
+Department    0
+Age           1
+Salary        1
+Experience    0
+Missing values after median imputation: 0
+
+5) DataFrame after adding Annual_Bonus and deleting Temporary_Flag:
+ Employee Department  Age  Salary  Experience  Annual_Bonus
+    Asha         IT 24.0 62000.0           2        6200.0
+    Rafi         HR 29.0 54000.0           5        5400.0
+    Mina         IT 27.0 72000.0           4        7200.0
+   Tuhin      Sales 31.0 61000.0           7        6100.0
+    Nila         HR 27.0 58000.0           3        5800.0
+   Sajid      Sales 26.0 61000.0           3        6100.0
+
+6) Sorted by Salary (descending):
+ Employee  Salary
+    Mina 72000.0
+    Asha 62000.0
+   Sajid 61000.0
+   Tuhin 61000.0
+    Nila 58000.0
+    Rafi 54000.0
+
+Department-wise summary:
+             Employee_Count  Average_Salary  Average_Experience
+Department                                                    
+HR                       2         56000.0                 4.0
+IT                       2         67000.0                 3.0
+Sales                    2         61000.0                 5.0
+
+7) Descriptive statistics for numeric columns:
+          Age    Salary  Experience
+count   6.00      6.00        6.00
+mean   27.33  61333.33        4.00
+std     2.42   5988.88        1.79
+min    24.00  54000.00        2.00
+25%    26.25  58750.00        3.00
+50%    27.00  61000.00        3.50
+75%    28.50  61750.00        4.75
+max    31.00  72000.00        7.00
+Salary mean = 61333.33; median = 61000.00; standard deviation = 5988.88
+
+Saved visualization: Output_Screenshots/Experiment_01/Experiment_01_Pandas_Department_Salary.png
+
+Result: Pandas successfully performed data loading, selection, cleaning, transformation, grouping and summary statistics.

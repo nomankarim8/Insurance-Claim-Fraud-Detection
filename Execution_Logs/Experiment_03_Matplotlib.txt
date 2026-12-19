@@ -1,0 +1,8 @@
+EXPERIMENT 03 - MATPLOTLIB VISUALIZATION FUNCTIONS
+Data prepared: 6 monthly sales values, 4 product categories, 8 study-score pairs, 15 exam scores and 4 traffic sources.
+Monthly sales: {'Jan': 12, 'Feb': 15, 'Mar': 14, 'Apr': 18, 'May': 22, 'Jun': 25}
+Product quantities: {'Laptop': 18, 'Tablet': 25, 'Phone': 40, 'Watch': 12}
+
+Saved visualization: Output_Screenshots/Experiment_03/Experiment_03_Matplotlib_Charts.png
+
+Result: Matplotlib generated line, bar, scatter, histogram, pie and subplot visualizations with readable labels and grid customization.

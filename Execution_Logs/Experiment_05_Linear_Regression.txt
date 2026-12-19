@@ -1,0 +1,42 @@
+EXPERIMENT 05 - LINEAR REGRESSION
+Dataset: Diabetes progression (442 rows, 10 available predictors).
+Selected feature: bmi | Target: quantitative disease-progression measure
+Missing values in selected data: 0
+Feature summary:
+            bmi
+count  442.000
+mean    -0.000
+std      0.048
+min     -0.090
+25%     -0.034
+50%     -0.007
+75%      0.031
+max      0.171
+
+Train samples: 353 | Test samples: 89
+Intercept: 152.0034
+Coefficient for bmi: 998.5777
+
+Evaluation metrics:
+MAE : 52.2600
+MSE : 4061.8259
+RMSE: 63.7325
+R2  : 0.2334
+
+First 10 actual vs predicted values:
+  Actual  Predicted
+  219.0     145.81
+   70.0     188.86
+  202.0     147.96
+  230.0     203.93
+  111.0     131.81
+   84.0     127.51
+  242.0     322.32
+  272.0     197.47
+   94.0      61.86
+   96.0     167.33
+
+Saved regression plot: Output_Screenshots/Experiment_05/Experiment_05_Linear_Regression_Fit.png
+Saved prediction comparison: Output_Screenshots/Experiment_05/Experiment_05_Actual_vs_Predicted.png
+
+Result: The model estimated a continuous target from BMI. R2 describes explained variance; the one-feature model is intentionally simple and is not intended for clinical prediction.

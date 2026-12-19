@@ -1,0 +1,34 @@
+EXPERIMENT 06 - LOGISTIC REGRESSION
+Dataset: Breast Cancer Wisconsin (Diagnostic), 569 samples, 30 numeric features.
+Class mapping: {0: np.str_('malignant'), 1: np.str_('benign')}
+Class counts:
+ target
+benign       357
+malignant    212
+Missing feature values: 0
+
+Train samples: 455 | Test samples: 114
+Accuracy : 0.9825
+Precision: 0.9861
+Recall   : 0.9861
+F1-score : 0.9861
+
+Confusion matrix (rows=actual, columns=predicted):
+ [[41  1]
+ [ 1 71]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+   malignant     0.9762    0.9762    0.9762        42
+      benign     0.9861    0.9861    0.9861        72
+
+    accuracy                         0.9825       114
+   macro avg     0.9812    0.9812    0.9812       114
+weighted avg     0.9825    0.9825    0.9825       114
+
+
+Saved confusion matrix: Output_Screenshots/Experiment_06/Experiment_06_Logistic_Confusion_Matrix.png
+Saved coefficient plot: Output_Screenshots/Experiment_06/Experiment_06_Logistic_Top_Coefficients.png
+
+Result: Logistic Regression learned a binary decision function from scaled diagnostic measurements. Metrics summarize performance on held-out data; this educational model is not a medical diagnostic device.

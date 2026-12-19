@@ -1,0 +1,29 @@
+EXPERIMENT 09 - DECISION TREE CLASSIFICATION
+Dataset: Iris (150 samples, 4 features).
+Features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+Target classes: [np.str_('setosa'), np.str_('versicolor'), np.str_('virginica')]
+
+Tree settings: criterion='gini', max_depth=4, random_state=42
+Train samples: 120 | Test samples: 30
+Accuracy: 0.9333
+Confusion matrix:
+ [[10  0  0]
+ [ 0  9  1]
+ [ 0  1  9]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+      setosa     1.0000    1.0000    1.0000        10
+  versicolor     0.9000    0.9000    0.9000        10
+   virginica     0.9000    0.9000    0.9000        10
+
+    accuracy                         0.9333        30
+   macro avg     0.9333    0.9333    0.9333        30
+weighted avg     0.9333    0.9333    0.9333        30
+
+Tree depth: 4 | Number of leaves: 7
+
+Saved tree visualization: Output_Screenshots/Experiment_09/Experiment_09_Decision_Tree_and_Confusion.png
+
+Result: The tree recursively selected feature thresholds that reduced class impurity. A depth limit controls complexity and helps reduce overfitting.

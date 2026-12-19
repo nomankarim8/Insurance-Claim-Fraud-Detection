@@ -1,0 +1,23 @@
+EXPERIMENT 04 - SEABORN STATISTICAL VISUALIZATION
+Dataset: Iris (150 rows, 4 measurement columns plus species).
+Columns: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)', 'species']
+
+First five rows:
+  sepal length (cm)  sepal width (cm)  petal length (cm)  petal width (cm) species
+               5.1               3.5                1.4               0.2  setosa
+               4.9               3.0                1.4               0.2  setosa
+               4.7               3.2                1.3               0.2  setosa
+               4.6               3.1                1.5               0.2  setosa
+               5.0               3.6                1.4               0.2  setosa
+
+Pearson correlation matrix:
+                    sepal length (cm)  sepal width (cm)  petal length (cm)  petal width (cm)
+sepal length (cm)               1.00             -0.12               0.87              0.82
+sepal width (cm)               -0.12              1.00              -0.43             -0.37
+petal length (cm)               0.87             -0.43               1.00              0.96
+petal width (cm)                0.82             -0.37               0.96              1.00
+
+Saved visualization: Output_Screenshots/Experiment_04/Experiment_04_Seaborn_Overview.png
+Saved pair plot: Output_Screenshots/Experiment_04/Experiment_04_Seaborn_Pairplot.png
+
+Result: Seaborn generated scatter, line, bar, histogram, box, heatmap and pairwise plots. The visualizations reveal class separation and feature correlations in the Iris dataset.

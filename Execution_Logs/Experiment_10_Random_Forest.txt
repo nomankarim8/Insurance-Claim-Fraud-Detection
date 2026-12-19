@@ -1,0 +1,39 @@
+EXPERIMENT 10 - RANDOM FOREST CLASSIFICATION
+Dataset: Breast Cancer Wisconsin (Diagnostic), 569 samples and 30 features.
+Class mapping: {0: np.str_('malignant'), 1: np.str_('benign')}
+Class counts:
+ target
+benign       357
+malignant    212
+
+Model: 300 trees, max_features='sqrt', random_state=42
+Train samples: 455 | Test samples: 114
+Accuracy : 0.9474
+Precision: 0.9583
+Recall   : 0.9583
+F1-score : 0.9583
+Confusion matrix:
+ [[39  3]
+ [ 3 69]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+   malignant     0.9286    0.9286    0.9286        42
+      benign     0.9583    0.9583    0.9583        72
+
+    accuracy                         0.9474       114
+   macro avg     0.9435    0.9435    0.9435       114
+weighted avg     0.9474    0.9474    0.9474       114
+
+
+Top five features by impurity importance:
+ worst perimeter         0.1373
+worst area              0.1373
+worst concave points    0.1155
+mean concave points     0.0918
+worst radius            0.0841
+
+Saved visualization: Output_Screenshots/Experiment_10/Experiment_10_Random_Forest_Results.png
+
+Result: Random Forest combined many randomized decision trees. Feature importance is a model-based ranking, not proof that a feature causes the target outcome.

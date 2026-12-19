@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+primaryColor = "#34d399"
+backgroundColor = "#0a100d"
+secondaryBackgroundColor = "#111a15"
+textColor = "#e6efe9"
+font = "Inter, Segoe UI, sans-serif"
+baseRadius = "12px"
+borderColor = "#1f2e25"
+
+[browser]
+gatherUsageStats = false

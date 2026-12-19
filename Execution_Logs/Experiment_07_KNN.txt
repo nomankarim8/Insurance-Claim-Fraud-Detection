@@ -1,0 +1,44 @@
+EXPERIMENT 07 - K-NEAREST NEIGHBORS (KNN)
+Dataset: Iris (150 samples, 4 features, 3 classes).
+Features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+Class counts: {np.str_('setosa'): np.int64(50), np.str_('versicolor'): np.int64(50), np.str_('virginica'): np.int64(50)}
+
+Cross-validation accuracy by k:
+k= 1: 0.9417
+k= 2: 0.9500
+k= 3: 0.9583
+k= 4: 0.9583
+k= 5: 0.9667
+k= 6: 0.9583
+k= 7: 0.9583
+k= 8: 0.9583
+k= 9: 0.9583
+k=10: 0.9667
+k=11: 0.9583
+k=12: 0.9667
+k=13: 0.9500
+k=14: 0.9583
+k=15: 0.9583
+Selected k = 5 (highest mean 5-fold CV accuracy on training data).
+
+Test accuracy: 0.9333
+Confusion matrix:
+ [[10  0  0]
+ [ 0 10  0]
+ [ 0  2  8]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+      setosa     1.0000    1.0000    1.0000        10
+  versicolor     0.8333    1.0000    0.9091        10
+   virginica     1.0000    0.8000    0.8889        10
+
+    accuracy                         0.9333        30
+   macro avg     0.9444    0.9333    0.9327        30
+weighted avg     0.9444    0.9333    0.9327        30
+
+
+Saved visualization: Output_Screenshots/Experiment_07/Experiment_07_KNN_CV_and_Confusion.png
+
+Result: KNN classified Iris samples using distances in standardized feature space. Small k values can be sensitive to noise; large k values smooth decision boundaries and may underfit.

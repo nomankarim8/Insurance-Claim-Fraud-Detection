@@ -1,0 +1,36 @@
+EXPERIMENT 11 - GAUSSIAN NAIVE BAYES
+Dataset: Iris (150 samples, 4 numerical features).
+Class counts: {np.str_('setosa'): np.int64(50), np.str_('versicolor'): np.int64(50), np.str_('virginica'): np.int64(50)}
+GaussianNB is suitable for continuous features modeled with class-conditional Gaussian distributions.
+
+Train samples: 120 | Test samples: 30
+Accuracy : 0.9667
+Precision: 0.9697
+Recall   : 0.9667
+F1-score : 0.9666
+Confusion matrix:
+ [[10  0  0]
+ [ 0  9  1]
+ [ 0  0 10]]
+
+Classification report:
+               precision    recall  f1-score   support
+
+      setosa     1.0000    1.0000    1.0000        10
+  versicolor     1.0000    0.9000    0.9474        10
+   virginica     0.9091    1.0000    0.9524        10
+
+    accuracy                         0.9667        30
+   macro avg     0.9697    0.9667    0.9666        30
+weighted avg     0.9697    0.9667    0.9666        30
+
+
+Example sample feature values:
+  sepal length (cm)  sepal width (cm)  petal length (cm)  petal width (cm)
+               4.4               3.0                1.3               0.2
+Predicted class: setosa
+Posterior class probabilities: {np.str_('setosa'): np.float64(1.0), np.str_('versicolor'): np.float64(0.0), np.str_('virginica'): np.float64(0.0)}
+
+Saved visualization: Output_Screenshots/Experiment_11/Experiment_11_Naive_Bayes_Confusion_Matrix.png
+
+Result: Gaussian Naive Bayes used Bayes' theorem and the conditional-independence assumption to estimate class probabilities. The assumption is an approximation for real datasets.

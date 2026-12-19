@@ -1,0 +1,9 @@
+{
+  "rows": 15420,
+  "columns": 33,
+  "legitimate": 14497,
+  "fraud": 923,
+  "fraud_percentage": 5.985732814526589,
+  "missing_values": 0,
+  "duplicate_rows_removed": 0
+}

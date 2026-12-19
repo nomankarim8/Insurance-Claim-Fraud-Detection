@@ -1,0 +1,35 @@
+EXPERIMENT 12 - K-MEANS CLUSTERING
+Dataset: Iris (150 samples). Clustering features: ['petal length (cm)', 'petal width (cm)'].
+No class labels are supplied to K-Means during training.
+
+Within-cluster sum of squares (inertia):
+k=1: 300.0000
+k=2: 54.1688
+k=3: 18.0270
+k=4: 12.2834
+k=5: 9.1521
+k=6: 7.2827
+k=7: 6.0112
+k=8: 5.1309
+
+Silhouette scores:
+k=2: 0.7434
+k=3: 0.6741
+k=4: 0.5988
+k=5: 0.5736
+k=6: 0.5818
+
+Selected k = 3
+Final inertia: 18.0270
+Final silhouette score: 0.6741
+Adjusted Rand Index vs known species (post-hoc only): 0.8857
+Cluster sizes: {np.int32(0): np.int64(48), np.int32(1): np.int64(50), np.int32(2): np.int64(52)}
+Centroids in original feature units:
+  petal length (cm)  petal width (cm)
+              5.57              2.06
+              1.46              0.25
+              4.30              1.32
+
+Saved visualization: Output_Screenshots/Experiment_12/Experiment_12_KMeans_Elbow_and_Clusters.png
+
+Result: K-Means partitioned scaled feature vectors into three groups. The elbow and silhouette analyses support cluster-count selection; the post-hoc ARI compares clusters with known labels but does not affect fitting.
