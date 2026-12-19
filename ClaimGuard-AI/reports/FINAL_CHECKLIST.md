@@ -14,3 +14,5 @@
 - [x] Proposal/final slides generated
 - [ ] Team details and live GitHub repository
 - [ ] External operational validation
+- [x] RiceTrust-AI implementation mapping documented
+- [x] Blue-cyan visual redesign applied consistently to app and presentations

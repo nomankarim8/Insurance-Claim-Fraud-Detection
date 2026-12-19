@@ -1,6 +1,8 @@
 # ClaimGuard AI — Project Status
 
 ## Completed
+- [x] RiceTrust-AI architecture and UI mapped to ClaimGuard AI
+- [x] Deep navy / blue-cyan redesign preserving the reference layout and CSS philosophy
 - [x] Verified real Kaggle-compatible CSV
 - [x] Modular source pipeline and saved model artifacts
 - [x] 60/20/20 stratified split
