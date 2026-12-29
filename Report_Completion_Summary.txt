@@ -1,0 +1,17 @@
+Insurance Claim Fraud Detection Project Report Completion Summary
+Project: Insurance Claim Fraud Detection Using Machine Learning / ClaimGuard AI
+University: City University, Bangladesh
+DOCX: Insurance_Claim_Fraud_Detection_Project_Report.docx
+PDF: Insurance_Claim_Fraud_Detection_Project_Report.pdf
+Page count: 46 A4 pages (PDF verified)
+Chapters: 13
+Actual PDF: verified with pypdf; DOCX ZIP package integrity: verified
+Figures: all genuine repository diagrams/screenshots included where available
+Tables: dataset, split, model, metrics, confusion matrix and supporting evidence
+Included source files: 32
+Execution-output sections: 2
+References: 13
+ZIP analysis status: repository workspace analyzed directly; attached ZIP paths not required because the extracted project directories were available.
+Missing or inaccessible files: none of the primary ClaimGuard implementation files were inaccessible.
+README inconsistency: root README is a 12-experiment laboratory description; ClaimGuard-AI is the actual insurance-fraud implementation.
+Unverified results: all metrics were loaded only from saved JSON/CSV artifacts.
